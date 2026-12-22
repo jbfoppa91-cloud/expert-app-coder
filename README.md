@@ -13,4 +13,4 @@ The checks assume that workspace (TanStack Start preview, typecheck, browser smo
 
 ## What it will not do
 
-It will not badge a model, a scrape, or a guessed incident as a live Waze or Google feed. An official public feed is the exception: poll it on a fixed cadence, cache it, show the bulletin time, and keep the last good result if the next pull fails.
+It will not badge a model, a scrape, or a guessed incident as a live Waze or Google feed. An official public feed is the exception: poll it on a fixed cadence (every 2 minutes when the publisher is faster than that), cache it, show the bulletin time and its age, and keep the last good result if the next pull fails.

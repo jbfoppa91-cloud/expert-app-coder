@@ -7,6 +7,8 @@ Use this after the UI looks finished and before the user-facing summary.
 - [ ] The job sentence is true in the running preview, not just in copy.
 - [ ] Sample or fused data is labeled. Nothing claims to be a live Waze,
       Google, or authority feed unless that call succeeded.
+- [ ] If a public feed is polled, the interval is visible, a failed pull keeps
+      the last good bulletin, and a modeled incident is never labeled live.
 - [ ] Empty, error, and loading states exist and were seen.
 - [ ] The three planned interactions were clicked with `agent-browser`.
 
